@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auto VIP</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #171819cb;
+    }
+
+    header {
+        background-color: #185A78;
+        color: rgb(19, 16, 16);
+        text-align: center;
+        padding: 20px;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 30px;
+    }
+
+    .card {
+        width: 280px;
+        background-color: rgba(255, 255, 255, 0.71);
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        padding: 15px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .card h2 {
+        margin: 10px 0 5px;
+        font-size: 18px;
+    }
+
+    .price {
+        color: #185A78;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 8px 15px;
+        background-color: #185A78;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 5px;
+    }
+
+    .btn:hover {
+        background-color: #0f3d52;
+    }
+
+    .back {
+        display: block;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    footer {
+        background-color: #185A78;
+        color: white;
+        text-align: center;
+        padding: 12px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Auto VIP</h1>
+</header>
+
+<div class="back">
+    <a href="index.html" class="btn">← Retour à l'accueil</a>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLnEqEA9Ow4kM3TviBvrp0RfjoWPwIaoHzQ&s">
+        <h2>Mercedes Classe G</h2>
+        <div class="price">5000 DH / Jour</div>
+        <a href="contact.html" class="btn">Réserver</a>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIe6cusWNQDFpjBxfWrr2tmmDwbzO0jSjKOQ&s">
+        <h2>Mercedes Classe E</h2>
+        <div class="price">4500 DH / Jour</div>
+        <a href="contact.html" class="btn">Réserver</a>
+    </div>
+
+    <div class="card">
+        <img src="data:image/jpeg;base64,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">
+        <h2>Mercedes Classe S Berline</h2>
+        <div class="price">6000 DH / Jour</div>
+        <a href="contact.html" class="btn">Réserver</a>
+    </div>
+
+</div>
+
+<footer>
+    © Auto SNH & MEL
+</footer>
+
+</body>
+</html>
